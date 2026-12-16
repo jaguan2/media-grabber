@@ -3,7 +3,7 @@ import { Header } from './Header'
 import { Footer } from './Footer'
 
 /** Full-width header/footer around a centered, readable content column. */
-export function AppLayout({ onGoHome, children }) {
+export function AppLayout({ onGoHome, page, children }) {
   return (
     <Box
       sx={{
@@ -37,7 +37,7 @@ export function AppLayout({ onGoHome, children }) {
         Skip to main content
       </Box>
 
-      <Header onGoHome={onGoHome} />
+      <Header onGoHome={onGoHome} page={page} />
       <Box
         component="main"
         id="main-content"

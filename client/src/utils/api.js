@@ -23,6 +23,11 @@ export async function resolveLink(url) {
   return jsonOrThrow(resp, 'Could not read that link.')
 }
 
+export async function getInstagramProfile(profile, { signal } = {}) {
+  const response = await fetch(`/api/instagram/profile?profile=${encodeURIComponent(profile)}`, { signal })
+  return jsonOrThrow(response, 'Could not load that Instagram profile.')
+}
+
 /** Start a video/audio/GIF download job → { id }. */
 export async function startJob({ url, format, height, playlistIndex }, { onProgress, signal } = {}) {
   const resp = await fetch('/api/jobs', {

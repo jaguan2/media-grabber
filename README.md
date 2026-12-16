@@ -4,6 +4,8 @@ An ad-free media downloader for YouTube, Instagram, and X. Paste a link, choose 
 format and quality, and save videos as MP4, MP3, or GIF, or photos as JPG, PNG, or ZIP.
 Runs locally, as a portable Windows app, or on Vercel.
 
+Browse available public Instagram profile previews at `/instagram`.
+
 ![Media Scraper home screen](docs/home.png)
 
 ## Tech stack
